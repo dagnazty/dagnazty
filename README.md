@@ -51,7 +51,7 @@ I build security tools, firmware, and utilities focused on **Flipper Zero**, **M
 | Project | Description | Stars |
 |---------|-------------|:-----:|
 | **[Evil-BW16-Control-Panel](https://github.com/dagnazty/Evil-BW16-Control-Panel)** `Python` | A sleek and intuitive GUI built with Tkinter for managing the Evil-BW16 device, designed for ethical WiFi... | 86 |
-| **[DagShell](https://github.com/dagnazty/DagShell)** `C++` | — | 53 |
+| **[DagShell](https://github.com/dagnazty/DagShell)** `C++` | — | 54 |
 | **[Flipper_Zero_Bad_USB](https://github.com/dagnazty/Flipper_Zero_Bad_USB)** | Flipper Zero Bad USB payloads | 46 |
 | **[Semi-Evil-M5Dial](https://github.com/dagnazty/Semi-Evil-M5Dial)** `C++` | Advanced firmware for M5Dial devices, enabling WiFi captive portals, SSID management, Karma attack tools, and... | 32 |
 | **[awokxdag](https://github.com/dagnazty/awokxdag)** `C++` | — | 26 |
@@ -68,6 +68,7 @@ I build security tools, firmware, and utilities focused on **Flipper Zero**, **M
 | **[Flipper_Keylogger](https://github.com/dagnazty/Flipper_Keylogger)** `C` | Flipper Zero Keylogger | 7 |
 | **[chatgpt-gui](https://github.com/dagnazty/chatgpt-gui)** `Python` | ChatGPT GUI | 6 |
 | **[Evil-M5Core2](https://github.com/dagnazty/Evil-M5Core2)** `HTML` | Evil-M5Project is an innovative tool developed for ethical testing and exploration of WiFi networks. It's... | 5 |
+| **[flipper-blackhat-os](https://github.com/dagnazty/flipper-blackhat-os)** `Python` | — | 5 |
 
 ---
 
@@ -76,7 +77,6 @@ I build security tools, firmware, and utilities focused on **Flipper Zero**, **M
 | Repository | Description | Stars | Language |
 |------------|-------------|:-----:|----------|
 | [ESP32](https://github.com/dagnazty/ESP32) | — | 4 | — |
-| [flipper-blackhat-os](https://github.com/dagnazty/flipper-blackhat-os) | — | 4 | `Python` |
 | [WorldMonitor_CYD](https://github.com/dagnazty/WorldMonitor_CYD) | — | 4 | `C` |
 | [Yappy_Invaders](https://github.com/dagnazty/Yappy_Invaders) | First version of Space Invaders for Flipper Zero for CFW Momentum | 3 | `C` |
 | [M5Dial_SPIFFS_Uploader](https://github.com/dagnazty/M5Dial_SPIFFS_Uploader) | SPIFFS uploader for M5Dial  | 2 | `Python` |
