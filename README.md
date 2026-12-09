@@ -52,7 +52,7 @@ I build security tools, firmware, and utilities focused on **Flipper Zero**, **M
 |---------|-------------|:-----:|
 | **[Evil-BW16-Control-Panel](https://github.com/dagnazty/Evil-BW16-Control-Panel)** `Python` | A sleek and intuitive GUI built with Tkinter for managing the Evil-BW16 device, designed for ethical WiFi... | 87 |
 | **[DagShell](https://github.com/dagnazty/DagShell)** `C++` | — | 55 |
-| **[Flipper_Zero_Bad_USB](https://github.com/dagnazty/Flipper_Zero_Bad_USB)** | Flipper Zero Bad USB payloads | 46 |
+| **[Flipper_Zero_Bad_USB](https://github.com/dagnazty/Flipper_Zero_Bad_USB)** | Flipper Zero Bad USB payloads | 47 |
 | **[Semi-Evil-M5Dial](https://github.com/dagnazty/Semi-Evil-M5Dial)** `C++` | Advanced firmware for M5Dial devices, enabling WiFi captive portals, SSID management, Karma attack tools, and... | 32 |
 | **[awokxdag](https://github.com/dagnazty/awokxdag)** `C++` | — | 26 |
 | **[ZLaZagne](https://github.com/dagnazty/ZLaZagne)** | LaZagne password recovery via Discord webhook for Flipper Zero. | 26 |
@@ -65,7 +65,7 @@ I build security tools, firmware, and utilities focused on **Flipper Zero**, **M
 | **[DAT](https://github.com/dagnazty/DAT)** `PowerShell` | dag's Audit Tool is a PowerShell script designed for in-depth auditing of various system components in a... | 9 |
 | **[dumbster](https://github.com/dagnazty/dumbster)** | Zip all files from Recycle Bin and uploads zip files to Discord via webhook. | 9 |
 | **[DScreen](https://github.com/dagnazty/DScreen)** | Scans and takes a screenshot of Desktop and saves all files, folders and applications names and uploads to... | 8 |
-| **[Flipper_Keylogger](https://github.com/dagnazty/Flipper_Keylogger)** `C` | Flipper Zero Keylogger | 7 |
+| **[Flipper_Keylogger](https://github.com/dagnazty/Flipper_Keylogger)** `C` | Flipper Zero Keylogger | 8 |
 | **[chatgpt-gui](https://github.com/dagnazty/chatgpt-gui)** `Python` | ChatGPT GUI | 6 |
 | **[Evil-M5Core2](https://github.com/dagnazty/Evil-M5Core2)** `HTML` | Evil-M5Project is an innovative tool developed for ethical testing and exploration of WiFi networks. It's... | 5 |
 | **[flipper-blackhat-os](https://github.com/dagnazty/flipper-blackhat-os)** `Python` | — | 5 |
