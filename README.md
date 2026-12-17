@@ -82,9 +82,9 @@ I build security tools, firmware, and utilities focused on **Flipper Zero**, **M
 | [M5Dial_SPIFFS_Uploader](https://github.com/dagnazty/M5Dial_SPIFFS_Uploader) | SPIFFS uploader for M5Dial  | 2 | `Python` |
 | [Python](https://github.com/dagnazty/Python) | Tools and Payloads made in Python. | 2 | `Python` |
 | [Eli](https://github.com/dagnazty/Eli) | — | 1 | `C++` |
+| [fm1-esp32-unbrick](https://github.com/dagnazty/fm1-esp32-unbrick) | — | 1 | `C` |
 | [m5Stack](https://github.com/dagnazty/m5Stack) | m5 Devices | 1 | `C++` |
 | [r](https://github.com/dagnazty/r) | — | 1 | `PowerShell` |
-| [fm1-esp32-unbrick](https://github.com/dagnazty/fm1-esp32-unbrick) | — | 0 | `C` |
 | [omarchy-xp-theme](https://github.com/dagnazty/omarchy-xp-theme) | — | 0 | `Shell` |
 | [PERF-1](https://github.com/dagnazty/PERF-1) | Live-performance firmware for the M-VAVE FM-1. Ten genres of self-playing music you steer... | 0 | `C` |
 | [phreak-fm1](https://github.com/dagnazty/phreak-fm1) | A live groovebox firmware for the M-VAVE FM-1 | 0 | `C` |
